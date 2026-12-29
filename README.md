@@ -1,8 +1,6 @@
 <div align="center">
 
-# SeleRT
-
-### Selective Retrieval of LLM Representations for Long-term Time Series Forecasting
+# SeleRT: Selective Retrieval of LLM Representations for Long-term Time Series Forecasting
 
 [Hyunwook Jeong](https://ppid0930.github.io), Youngwan Jo, Minwoo Hong, and Sanghyun Park<sup>†</sup>
 
