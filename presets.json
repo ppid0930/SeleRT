@@ -1,0 +1,23 @@
+{
+  "ETTh1-96": {"percent": 100, "seed": 2026, "patience": 5, "learning_rate": 0.0001, "dropout": 0.2, "epochs": 20, "batch_size": 8, "reg_weight": 1, "d_model": 128, "d_ff": 128, "e_layers": 1},
+  "ETTh1-192": {"percent": 100, "seed": 2026, "patience": 5, "learning_rate": 0.0001, "dropout": 0.3, "epochs": 20, "batch_size": 8, "reg_weight": 1, "d_model": 32, "d_ff": 128, "e_layers": 5},
+  "ETTh1-336": {"percent": 100, "seed": 2026, "patience": 5, "learning_rate": 0.001, "dropout": 0.2, "epochs": 20, "batch_size": 24, "reg_weight": 0.1, "d_model": 32, "d_ff": 64, "e_layers": 4},
+  "ETTh1-720": {"percent": 100, "seed": 2026, "patience": 5, "learning_rate": 0.001, "dropout": 0.3, "epochs": 20, "batch_size": 16, "reg_weight": 10, "d_model": 128, "d_ff": 64, "e_layers": 2},
+  "ETTh2-96": {"percent": 10, "seed": 2024, "patience": 5, "learning_rate": 0.0001, "dropout": 0.3, "epochs": 20, "batch_size": 24, "reg_weight": 1, "d_model": 32, "d_ff": 128, "e_layers": 5},
+  "ETTh2-192": {"percent": 10, "seed": 2024, "patience": 5, "learning_rate": 0.0001, "dropout": 0.3, "epochs": 20, "batch_size": 16, "reg_weight": 1, "d_model": 128, "d_ff": 64, "e_layers": 3},
+  "ETTh2-336": {"percent": 10, "seed": 2024, "patience": 5, "learning_rate": 0.0001, "dropout": 0.2, "epochs": 20, "batch_size": 8, "reg_weight": 10, "d_model": 64, "d_ff": 64, "e_layers": 2},
+  "ETTh2-720": {"percent": 10, "seed": 2024, "patience": 5, "learning_rate": 0.0001, "dropout": 0.3, "epochs": 20, "batch_size": 24, "reg_weight": 1, "d_model": 32, "d_ff": 128, "e_layers": 1},
+  "ETTm1-96": {"percent": 10, "seed": 2024, "patience": 3, "learning_rate": 0.0001, "dropout": 0.2, "epochs": 10, "batch_size": 24, "reg_weight": 10, "d_model": 64, "d_ff": 64, "e_layers": 1},
+  "ETTm1-192": {"percent": 10, "seed": 2024, "patience": 3, "learning_rate": 0.0001, "dropout": 0.3, "epochs": 10, "batch_size": 16, "reg_weight": 10, "d_model": 64, "d_ff": 64, "e_layers": 1},
+  "ETTm1-336": {"percent": 10, "seed": 2024, "patience": 3, "learning_rate": 0.0001, "dropout": 0.2, "epochs": 10, "batch_size": 8, "reg_weight": 1, "d_model": 32, "d_ff": 128, "e_layers": 3},
+  "ETTm1-720": {"percent": 10, "seed": 2024, "patience": 3, "learning_rate": 0.0001, "dropout": 0.2, "epochs": 10, "batch_size": 16, "reg_weight": 10, "d_model": 64, "d_ff": 128, "e_layers": 1},
+  "ETTm2-96": {"percent": 10, "seed": 2024, "patience": 3, "learning_rate": 0.001, "dropout": 0.2, "epochs": 10, "batch_size": 24, "reg_weight": 10, "d_model": 64, "d_ff": 128, "e_layers": 2},
+  "ETTm2-192": {"percent": 10, "seed": 2024, "patience": 3, "learning_rate": 0.0001, "dropout": 0.3, "epochs": 10, "batch_size": 24, "reg_weight": 10, "d_model": 128, "d_ff": 128, "e_layers": 1},
+  "ETTm2-336": {"percent": 10, "seed": 2024, "patience": 3, "learning_rate": 0.0001, "dropout": 0.3, "epochs": 10, "batch_size": 24, "reg_weight": 10, "d_model": 64, "d_ff": 128, "e_layers": 5},
+  "ETTm2-720": {"percent": 10, "seed": 2024, "patience": 3, "learning_rate": 0.0001, "dropout": 0.3, "epochs": 10, "batch_size": 16, "reg_weight": 10, "d_model": 64, "d_ff": 128, "e_layers": 2},
+  "ECL-720": {"percent": 10, "seed": 2024, "patience": 3, "learning_rate": 0.001, "dropout": 0.3, "epochs": 10, "batch_size": 8, "reg_weight": 10, "d_model": 128, "d_ff": 128, "e_layers": 1},
+  "Weather-720": {"percent": 10, "seed": 2024, "patience": 3, "learning_rate": 0.0001, "dropout": 0.2, "epochs": 10, "batch_size": 8, "reg_weight": 1, "d_model": 128, "d_ff": 128, "e_layers": 1},
+  "Exchange-96": {"percent": 10, "seed": 2024, "patience": 5, "learning_rate": 0.0001, "dropout": 0.3, "epochs": 20, "batch_size": 24, "reg_weight": 10, "d_model": 32, "d_ff": 128, "e_layers": 1},
+  "Exchange-192": {"percent": 10, "seed": 2024, "patience": 5, "learning_rate": 0.001, "dropout": 0.3, "epochs": 20, "batch_size": 8, "reg_weight": 10, "d_model": 32, "d_ff": 128, "e_layers": 5},
+  "Exchange-336": {"percent": 10, "seed": 2024, "patience": 5, "learning_rate": 0.001, "dropout": 0.2, "epochs": 20, "batch_size": 8, "reg_weight": 10, "d_model": 64, "d_ff": 128, "e_layers": 3}
+}
