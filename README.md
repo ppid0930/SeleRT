@@ -11,8 +11,6 @@
 
 [Overview](#overview) · [Installation](#installation) · [Datasets](#datasets) · [Training](#training) · [Citation](#citation)
 
-<sub>† Corresponding author</sub>
-
 </div>
 
 Official PyTorch implementation of **[SeleRT: Selective Retrieval of LLM Representations for Long-term Time Series Forecasting](https://doi.org/10.1145/3799682.3840720)** (CIKM 2026).
