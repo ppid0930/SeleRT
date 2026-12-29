@@ -1,15 +1,47 @@
+<div align="center">
+
 # SeleRT
+
+### Selective Retrieval of LLM Representations for Long-term Time Series Forecasting
+
+[Hyunwook Jeong](https://ppid0930.github.io), Youngwan Jo, Minwoo Hong, and Sanghyun Park<sup>†</sup>
+
+[Data Engineering Lab](https://delab.yonsei.ac.kr/), Yonsei University
+
+[![CIKM 2026](https://img.shields.io/badge/CIKM-2026-0b5688)](https://doi.org/10.1145/3799682.3840720)
+[![Paper](https://img.shields.io/badge/Paper-ACM_Digital_Library-0b5688)](https://doi.org/10.1145/3799682.3840720)
+
+[Overview](#overview) · [Installation](#installation) · [Datasets](#datasets) · [Training](#training) · [Citation](#citation)
+
+<sub>† Corresponding author</sub>
+
+</div>
 
 Official PyTorch implementation of **[SeleRT: Selective Retrieval of LLM Representations for Long-term Time Series Forecasting](https://doi.org/10.1145/3799682.3840720)** (CIKM 2026).
 
-Hyunwook Jeong, Youngwan Jo, Minwoo Hong, and Sanghyun Park
+## Overview
 
-[Paper](https://doi.org/10.1145/3799682.3840720) · [Model](models/SeleRT.py) · [Training](#training) · [Citation](#citation)
+<p align="center">
+  <img src="assets/framework.png" alt="Overview of the SeleRT framework: a text branch with Statistics-Aware Dynamic Layer Fusion, a time series branch, and Patch-wise Learnable Query Retrieval" width="100%">
+</p>
 
 SeleRT uses time-series statistics to decide which layers of a frozen GPT-2 to draw from. Each temporal patch then retrieves information from the resulting token representations through a learned query.
 
 - **Statistics-Aware Dynamic Layer Fusion (SADLF)** computes a distribution over layers for each input series and applies LayerNorm to the weighted sum of hidden states.
 - **Patch-Wise Learnable Query Retrieval (PLQR)** pairs each query with its corresponding patch using block-masked attention. The queries attend to the fused text features and then exchange information across patches.
+
+## Repository structure
+
+```text
+SeleRT/
+├── models/SeleRT.py        # SeleRT model, including SADLF and PLQR
+├── layers/                 # Patch embedding and normalization
+├── tests/test_selert.py    # Unit tests
+├── data.py                 # Dataset loading and splits
+├── presets.json            # 21 training presets
+├── train.py                # Training and evaluation
+└── requirements.txt
+```
 
 ## Installation
 
